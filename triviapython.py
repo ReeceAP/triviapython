@@ -1,4 +1,4 @@
-import urllib, json, random, sys, html, string
+import urllib.request, json, random, sys, html, string
 url = "https://opentdb.com/api.php?amount=1"
 response = urllib.request.urlopen(url)
 data = json.load(response)
@@ -83,7 +83,7 @@ else:
                 print ("Your answer: " + answers[1])
                 if usrAns == data['results'][0]['correct_answer']:
                         print ("You got it right!")
-                        sys.sys.exit(0)
+                        sys.exit(0)
                 else:
                         print ("Wrong :(")
                         print ("Correct answer was: " + ansCorrect)
